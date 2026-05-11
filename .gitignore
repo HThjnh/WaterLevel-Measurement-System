@@ -1,0 +1,12 @@
+# Keil C51 - Junk files
+Listings/
+Objects/
+*.lst
+*.obj
+*.m51
+*.__i
+*.lnp
+
+# Executable
+*.hex
+*.bin
